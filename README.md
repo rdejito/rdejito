@@ -1,24 +1,24 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=220&section=header&text=Rainiel&fontSize=80&fontColor=ffffff&fontAlignY=36&desc=Code%20%7C%20Create%20%7C%20Conquer&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
+<img src="assets/cyber-banner.png" width="100%" alt="Rainiel — AI Explorer // DTS Trainee" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=DC143C&center=true&vCenter=true&width=700&height=50&lines=%E2%9A%94%EF%B8%8F+AI+Product+Engineer+%7C+DTS+Trainee;%F0%9F%A4%96+Exploring+AI-assisted+development;%F0%9F%A7%A0+Using+AI+in+work+%2B+personal+projects;%F0%9F%90%8D+Arch+%2B+Hyprland+Enjoyer" />
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=22&pause=900&color=00F0FF&center=true&vCenter=true&width=900&height=50&lines=%5B+SYSTEM+ONLINE+%5D+RAINIEL.EXE;%3E+AI+EXPLORER+%2F%2F+DTS+TRAINEE;%3E+USING+AI+IN+WORK+%2B+PERSONAL+PROJECTS;%3E+NO+STACK+MASTERED+YET+%E2%80%94+LEARNING+IN+PUBLIC" alt="Typing terminal" />
 
 <br/>
 
-<a href="https://github.com/rdejito"><img alt="followers" title="Follow me on GitHub" src="https://img.shields.io/github/followers/rdejito?color=dc143c&style=for-the-badge&logo=github&label=Follow" /></a>
+<a href="https://github.com/rdejito"><img alt="followers" title="Follow me on GitHub" src="https://img.shields.io/github/followers/rdejito?color=ff2a6d&labelColor=05010f&style=for-the-badge&logo=github&label=FOLLOW" /></a>
 &nbsp;
-<img src="https://komarev.com/ghpvc/?username=rdejito&color=dc143c&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=rdejito&color=00f0ff&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
 &nbsp;
-<a href="https://rdejito.github.io/"><img src="https://img.shields.io/badge/Portfolio-live-dc143c?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://rdejito.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-ONLINE-ff2a6d?style=for-the-badge&labelColor=05010f&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 &nbsp;
-<a href="https://littlemomentsphotobooth.vercel.app"><img src="https://img.shields.io/badge/Photobooth-live-dc143c?style=for-the-badge&logo=webcam&logoColor=white" alt="Photobooth" /></a>
+<a href="https://littlemomentsphotobooth.vercel.app"><img src="https://img.shields.io/badge/PHOTOBOOTH-ONLINE-00f0ff?style=for-the-badge&labelColor=05010f&logo=webcam&logoColor=white" alt="Photobooth" /></a>
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Animated divider" />
+<img src="assets/cyber-divider.gif" width="100%" alt="" />
 
-## ⚡ 一 — Who Am I
+<img src="assets/headers/01-who-am-i.png" width="100%" alt="01 — Who Am I" />
 
 <img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding" />
 
@@ -51,32 +51,32 @@ const rainiel: Developer = {
 
 <br clear="right" />
 
----
+<img src="assets/cyber-divider.gif" width="100%" alt="" />
 
-## 🔥 二 — Current Arc
+<img src="assets/headers/02-current-arc.png" width="100%" alt="02 — Current Arc" />
 
 ```console
 rainiel@arch ~ $ ./current-arc.sh
 
-  ▸ Exploring how AI can speed up my work without replacing my thinking
-  ▸ Testing AI-assisted workflows for coding, writing, and personal projects
-  ▸ Building frontends to keep the fundamentals sharp
-  ▸ Learning what actually sticks — not collecting tools for the sake of it
-  ▸ Living in the terminal — Arch, Hyprland, and dotfiles
+  [01] Exploring how AI can speed up my work without replacing my thinking
+  [02] Testing AI-assisted workflows for coding, writing, and personal projects
+  [03] Building frontends to keep the fundamentals sharp
+  [04] Learning what actually sticks — not collecting tools for the sake of it
+  [05] Living in the terminal — Arch, Hyprland, and dotfiles
 
 rainiel@arch ~ $ █
 ```
 
----
+<img src="assets/cyber-divider.gif" width="100%" alt="" />
 
-## 🚀 三 — Featured Projects
+<img src="assets/headers/03-featured-projects.png" width="100%" alt="03 — Featured Projects" />
 
 <table>
 <tr>
 <td width="50%" align="center">
 
 <a href="https://littlemomentsphotobooth.vercel.app">
-  <img src="assets/photobooth-preview.png" width="100%" alt="Little Moments Photobooth preview" />
+  <img src="assets/photobooth-card.png" width="100%" alt="Little Moments Photobooth" />
 </a>
 
 <strong>Little Moments Photobooth</strong>
@@ -89,14 +89,14 @@ friends, pick a frame, and capture a group photo together over WebRTC.
 <img src="https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white" />
 <img src="https://img.shields.io/badge/PeerJS-1C1E24?style=flat-square&logo=webrtc&logoColor=white" />
 
-<a href="https://littlemomentsphotobooth.vercel.app"><img src="https://img.shields.io/badge/Live%20demo-dc143c?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
-<a href="https://github.com/rdejito/photobooth"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source" /></a>
+<a href="https://littlemomentsphotobooth.vercel.app"><img src="https://img.shields.io/badge/ACCESS-LIVE-ff2a6d?style=for-the-badge&labelColor=05010f&logo=vercel&logoColor=white" alt="Live demo" /></a>
+<a href="https://github.com/rdejito/photobooth"><img src="https://img.shields.io/badge/READ-SOURCE-00f0ff?style=for-the-badge&labelColor=05010f&logo=github&logoColor=white" alt="Source" /></a>
 
 </td>
 <td width="50%" align="center">
 
 <a href="https://rdejito.github.io/">
-  <img src="assets/portfolio-preview.png" width="100%" alt="Portfolio preview" />
+  <img src="assets/portfolio-card.png" width="100%" alt="Portfolio" />
 </a>
 
 <strong>Portfolio</strong>
@@ -109,8 +109,8 @@ I'm proud enough to put a link on.
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
 <img src="https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white" />
 
-<a href="https://rdejito.github.io/"><img src="https://img.shields.io/badge/Live%20demo-dc143c?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
-<a href="https://github.com/rdejito/rdejito.github.io"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source" /></a>
+<a href="https://rdejito.github.io/"><img src="https://img.shields.io/badge/ACCESS-LIVE-ff2a6d?style=for-the-badge&labelColor=05010f&logo=vercel&logoColor=white" alt="Live demo" /></a>
+<a href="https://github.com/rdejito/rdejito.github.io"><img src="https://img.shields.io/badge/READ-SOURCE-00f0ff?style=for-the-badge&labelColor=05010f&logo=github&logoColor=white" alt="Source" /></a>
 
 </td>
 </tr>
@@ -122,9 +122,9 @@ I'm proud enough to put a link on.
 
 </div>
 
----
+<img src="assets/cyber-divider.gif" width="100%" alt="" />
 
-## ⚙️ 四 — Arsenal
+<img src="assets/headers/04-arsenal.png" width="100%" alt="04 — Arsenal" />
 
 <div align="center">
 
@@ -144,29 +144,33 @@ I'm proud enough to put a link on.
 
 </div>
 
----
+<img src="assets/cyber-divider.gif" width="100%" alt="" />
 
-## 📊 五 — Battle Records
+<img src="assets/headers/05-battle-records.png" width="100%" alt="05 — Battle Records" />
+
+<div align="center"><code>[ LIVE_TELEMETRY // AUTO-UPDATED ]</code></div>
+
+<br/>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rdejito&theme=tokyonight" alt="GitHub Stats" width="340" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rdejito&theme=radical" alt="GitHub Stats" width="340" />
   &nbsp;
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rdejito&theme=tokyonight" alt="Top Languages by Repo" width="340" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rdejito&theme=radical" alt="Top Languages by Repo" width="340" />
 </p>
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=rdejito&theme=tokyonight&hide_border=true&background=0d1117&ring=dc143c&fire=dc143c&currStreakLabel=dc143c" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=rdejito&theme=radical&hide_border=true&background=05010f&ring=00f0ff&fire=ff2a6d&currStreakLabel=00f0ff&sideLabels=00f0ff&dates=7a00ff" alt="GitHub Streak" />
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rdejito&theme=tokyonight" alt="Profile summary" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rdejito&theme=radical" alt="Profile summary" width="100%" />
 
 </div>
 
----
+<img src="assets/cyber-divider.gif" width="100%" alt="" />
 
-## 🐍 六 — Contribution Trail
+<img src="assets/headers/06-contribution-trail.png" width="100%" alt="06 — Contribution Trail" />
 
 <div align="center">
 
@@ -180,80 +184,80 @@ I'm proud enough to put a link on.
 
 > The snake is generated daily by GitHub Actions. First run: **Actions → Generate Snake → Run workflow**.
 
----
+<img src="assets/cyber-divider.gif" width="100%" alt="" />
 
-## 🌱 七 — Currently Learning
+<img src="assets/headers/07-currently-learning.png" width="100%" alt="07 — Currently Learning" />
 
-<img align="right" width="200" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" alt="Cat typing" />
+<img align="right" width="320" src="assets/learning-terminal.gif" alt="learning.exe terminal" />
 
 <div align="center">
 
-| Topic | Why |
+| Directive | Status |
 | :-- | :-- |
-| 🤖 AI-assisted development | Using AI as a copilot, not a crutch |
-| 🧠 Prompting & context | Getting useful output instead of generic fluff |
-| ⚡ Workflow automation | Letting AI handle the repetitive parts |
-| 🧪 Fundamentals | Keeping the basics sharp so I can judge AI output |
-| 🚀 Shipping | Turning small experiments into real projects |
+| 🤖 AI-assisted development | Running — copilot, not a crutch |
+| 🧠 Prompting & context | Calibrating — useful output over generic fluff |
+| ⚡ Workflow automation | Scripting — let AI eat the repetitive parts |
+| 🧪 Fundamentals | Maintaining — so I can judge AI output |
+| 🚀 Shipping | Iterating — experiments → real projects |
 
 </div>
 
 <br clear="right" />
 
----
+<img src="assets/cyber-divider.gif" width="100%" alt="" />
 
-## 🌐 八 — Base of Operations
+<img src="assets/headers/08-base-of-operations.png" width="100%" alt="08 — Base of Operations" />
 
 <div align="center">
 
-<a href="https://rdejito.github.io/"><img src="https://img.shields.io/badge/Portfolio-rdejito.github.io-dc143c?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+<a href="https://rdejito.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-rdejito.github.io-ff2a6d?style=for-the-badge&labelColor=05010f&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
 &nbsp;
-<a href="https://github.com/rdejito/dotfiles"><img src="https://img.shields.io/badge/Dotfiles-Arch%20%2B%20Hyprland-dc143c?style=for-the-badge&logo=archlinux&logoColor=white" alt="Dotfiles" /></a>
+<a href="https://github.com/rdejito/dotfiles"><img src="https://img.shields.io/badge/DOTFILES-Arch%20%2B%20Hyprland-00f0ff?style=for-the-badge&labelColor=05010f&logo=archlinux&logoColor=white" alt="Dotfiles" /></a>
 &nbsp;
-<a href="https://github.com/rdejito/HyprSetup"><img src="https://img.shields.io/badge/Rice-Catppuccin%20Mocha-dc143c?style=for-the-badge&logo=hyprland&logoColor=white" alt="HyprSetup" /></a>
+<a href="https://github.com/rdejito/HyprSetup"><img src="https://img.shields.io/badge/RICE-Catppuccin%20Mocha-7a00ff?style=for-the-badge&labelColor=05010f&logo=hyprland&logoColor=white" alt="HyprSetup" /></a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/-1e1e2e-1e1e2e?style=flat-square" />
-<img src="https://img.shields.io/badge/-181825-181825?style=flat-square" />
-<img src="https://img.shields.io/badge/-313244-313244?style=flat-square" />
-<img src="https://img.shields.io/badge/-dc143c-dc143c?style=flat-square" />
-<img src="https://img.shields.io/badge/-f5e0dc-f5e0dc?style=flat-square" />
-<img src="https://img.shields.io/badge/-cdd6f4-cdd6f4?style=flat-square" />
+<img src="https://img.shields.io/badge/-05010f-05010f?style=flat-square" />
+<img src="https://img.shields.io/badge/-0b0318-0b0318?style=flat-square" />
+<img src="https://img.shields.io/badge/-00f0ff-00f0ff?style=flat-square" />
+<img src="https://img.shields.io/badge/-ff2a6d-ff2a6d?style=flat-square" />
+<img src="https://img.shields.io/badge/-7a00ff-7a00ff?style=flat-square" />
+<img src="https://img.shields.io/badge/-eafbff-eafbff?style=flat-square" />
 
-<sub>Catppuccin Mocha, with a crimson accent.</sub>
-
-</div>
-
----
-
-## 💬 九 — Words I Code By
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random dev quote" />
+<sub><code>// PALETTE_01 — CRIMSON HEART, NEON SOUL</code></sub>
 
 </div>
 
----
+<img src="assets/cyber-divider.gif" width="100%" alt="" />
 
-## 📡 十 — Contact Channels
+<img src="assets/headers/09-words-i-code-by.png" width="100%" alt="09 — Words I Code By" />
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dejitoleiniar0@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rainiel-dejito-b60288394)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rdejito)
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random dev quote" />
+
+</div>
+
+<img src="assets/cyber-divider.gif" width="100%" alt="" />
+
+<img src="assets/headers/10-contact-channels.png" width="100%" alt="10 — Contact Channels" />
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/GMAIL-EMAIL_ME-ff2a6d?style=for-the-badge&labelColor=05010f&logo=gmail&logoColor=white)](mailto:dejitoleiniar0@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-00f0ff?style=for-the-badge&labelColor=05010f&logo=linkedin&logoColor=white)](https://linkedin.com/in/rainiel-dejito-b60288394)
+[![GitHub](https://img.shields.io/badge/GITHUB-RDEJITO-eafbff?style=for-the-badge&labelColor=05010f&logo=github&logoColor=black)](https://github.com/rdejito)
 
 <br/><br/>
 
-<img src="https://img.shields.io/github/last-commit/rdejito/rdejito?color=dc143c&style=flat-square&label=profile%20updated" alt="Last updated" />
+<img src="https://img.shields.io/github/last-commit/rdejito/rdejito?color=7a00ff&labelColor=05010f&style=flat-square&label=LAST%20TRANSMISSION" alt="Last updated" />
 
 </div>
 
----
+<img src="assets/cyber-divider.gif" width="100%" alt="" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=120&section=footer&animation=fadeIn" width="100%" />
+<img src="assets/cyber-footer.png" width="100%" alt="END OF LINE" />
 
 <div align="center">
   <em>Consistency &gt; intensity.</em>
