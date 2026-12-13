@@ -188,9 +188,11 @@ I'm proud enough to put a link on.
 
 <img src="assets/headers/07-currently-learning.png" width="100%" alt="07 — Currently Learning" />
 
-<img align="right" width="320" src="assets/learning-terminal.gif" alt="learning.exe terminal" />
-
 <div align="center">
+
+<img width="320" src="assets/learning-terminal.gif" alt="learning.exe terminal" />
+
+<br/>
 
 | Directive | Status |
 | :-- | :-- |
@@ -201,8 +203,6 @@ I'm proud enough to put a link on.
 | 🚀 Shipping | Iterating — experiments → real projects |
 
 </div>
-
-<br clear="right" />
 
 <img src="assets/cyber-divider.gif" width="100%" alt="" />
 
