@@ -20,7 +20,7 @@
 
 <img src="assets/headers/01-who-am-i.png" width="100%" alt="01 — Who Am I" />
 
-<img align="right" width="260" src="assets/typing-cats.gif" alt="Two cats typing" />
+<img align="right" width="260" src="assets/typing-cats-v2.gif" alt="Two different cats typing" />
 
 I'm **Rainiel** — a frontend developer and DTS trainee who likes turning ideas into
 things people can actually click. Right now I'm less interested in "mastering a stack"
