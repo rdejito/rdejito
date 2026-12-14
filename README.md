@@ -2,17 +2,14 @@
 
 <img src="assets/cyber-banner.png" width="100%" alt="Rainiel — AI Explorer // DTS Trainee" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=22&pause=900&color=00F0FF&center=true&vCenter=true&width=900&height=50&lines=%5B+SYSTEM+ONLINE+%5D+RAINIEL.EXE;%3E+AI+EXPLORER+%2F%2F+DTS+TRAINEE;%3E+USING+AI+IN+WORK+%2B+PERSONAL+PROJECTS;%3E+NO+STACK+MASTERED+YET+%E2%80%94+LEARNING+IN+PUBLIC" alt="Typing terminal" />
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=700&size=22&pause=900&color=7DD8E4&center=true&vCenter=true&width=900&height=50&lines=%5B+SYSTEM+ONLINE+%5D+RAINIEL.EXE;%3E+AI+EXPLORER+%2F%2F+DTS+TRAINEE;%3E+USING+AI+IN+WORK+%2B+PERSONAL+PROJECTS;%3E+NO+STACK+MASTERED+YET+%E2%80%94+LEARNING+IN+PUBLIC" alt="Typing terminal" />
 
 <br/>
 
 <a href="https://github.com/rdejito"><img alt="followers" title="Follow me on GitHub" src="https://img.shields.io/github/followers/rdejito?color=ff2a6d&labelColor=05010f&style=for-the-badge&logo=github&label=FOLLOW" /></a>
 &nbsp;
-<img src="https://komarev.com/ghpvc/?username=rdejito&color=00f0ff&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=rdejito&color=2b8f9a&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
 &nbsp;
-<a href="https://rdejito.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-ONLINE-ff2a6d?style=for-the-badge&labelColor=05010f&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-&nbsp;
-<a href="https://littlemomentsphotobooth.vercel.app"><img src="https://img.shields.io/badge/PHOTOBOOTH-ONLINE-00f0ff?style=for-the-badge&labelColor=05010f&logo=webcam&logoColor=white" alt="Photobooth" /></a>
 
 </div>
 
@@ -90,7 +87,7 @@ friends, pick a frame, and capture a group photo together over WebRTC.
 <img src="https://img.shields.io/badge/PeerJS-1C1E24?style=flat-square&logo=webrtc&logoColor=white" />
 
 <a href="https://littlemomentsphotobooth.vercel.app"><img src="https://img.shields.io/badge/ACCESS-LIVE-ff2a6d?style=for-the-badge&labelColor=05010f&logo=vercel&logoColor=white" alt="Live demo" /></a>
-<a href="https://github.com/rdejito/photobooth"><img src="https://img.shields.io/badge/READ-SOURCE-00f0ff?style=for-the-badge&labelColor=05010f&logo=github&logoColor=white" alt="Source" /></a>
+<a href="https://github.com/rdejito/photobooth"><img src="https://img.shields.io/badge/READ-SOURCE-16343a?style=for-the-badge&labelColor=05010f&logo=github&logoColor=7dd8e4" alt="Source" /></a>
 
 </td>
 <td width="50%" align="center">
@@ -110,7 +107,7 @@ I'm proud enough to put a link on.
 <img src="https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white" />
 
 <a href="https://rdejito.github.io/"><img src="https://img.shields.io/badge/ACCESS-LIVE-ff2a6d?style=for-the-badge&labelColor=05010f&logo=vercel&logoColor=white" alt="Live demo" /></a>
-<a href="https://github.com/rdejito/rdejito.github.io"><img src="https://img.shields.io/badge/READ-SOURCE-00f0ff?style=for-the-badge&labelColor=05010f&logo=github&logoColor=white" alt="Source" /></a>
+<a href="https://github.com/rdejito/rdejito.github.io"><img src="https://img.shields.io/badge/READ-SOURCE-16343a?style=for-the-badge&labelColor=05010f&logo=github&logoColor=7dd8e4" alt="Source" /></a>
 
 </td>
 </tr>
@@ -160,7 +157,7 @@ I'm proud enough to put a link on.
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=rdejito&theme=radical&hide_border=true&background=05010f&ring=00f0ff&fire=ff2a6d&currStreakLabel=00f0ff&sideLabels=00f0ff&dates=7a00ff" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=rdejito&theme=radical&hide_border=true&background=05010f&ring=7dd8e4&fire=ff2a6d&currStreakLabel=7dd8e4&sideLabels=7dd8e4&dates=7a00ff" alt="GitHub Streak" />
 
 <br/><br/>
 
@@ -212,7 +209,7 @@ I'm proud enough to put a link on.
 
 <a href="https://rdejito.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-rdejito.github.io-ff2a6d?style=for-the-badge&labelColor=05010f&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
 &nbsp;
-<a href="https://github.com/rdejito/dotfiles"><img src="https://img.shields.io/badge/DOTFILES-Arch%20%2B%20Hyprland-00f0ff?style=for-the-badge&labelColor=05010f&logo=archlinux&logoColor=white" alt="Dotfiles" /></a>
+<a href="https://github.com/rdejito/dotfiles"><img src="https://img.shields.io/badge/DOTFILES-Arch%20%2B%20Hyprland-16343a?style=for-the-badge&labelColor=05010f&logo=archlinux&logoColor=7dd8e4" alt="Dotfiles" /></a>
 &nbsp;
 <a href="https://github.com/rdejito/HyprSetup"><img src="https://img.shields.io/badge/RICE-Catppuccin%20Mocha-7a00ff?style=for-the-badge&labelColor=05010f&logo=hyprland&logoColor=white" alt="HyprSetup" /></a>
 
@@ -220,7 +217,7 @@ I'm proud enough to put a link on.
 
 <img src="https://img.shields.io/badge/-05010f-05010f?style=flat-square" />
 <img src="https://img.shields.io/badge/-0b0318-0b0318?style=flat-square" />
-<img src="https://img.shields.io/badge/-00f0ff-00f0ff?style=flat-square" />
+<img src="https://img.shields.io/badge/-7dd8e4-7dd8e4?style=flat-square" />
 <img src="https://img.shields.io/badge/-ff2a6d-ff2a6d?style=flat-square" />
 <img src="https://img.shields.io/badge/-7a00ff-7a00ff?style=flat-square" />
 <img src="https://img.shields.io/badge/-eafbff-eafbff?style=flat-square" />
@@ -246,7 +243,7 @@ I'm proud enough to put a link on.
 <div align="center">
 
 [![Email](https://img.shields.io/badge/GMAIL-EMAIL_ME-ff2a6d?style=for-the-badge&labelColor=05010f&logo=gmail&logoColor=white)](mailto:dejitoleiniar0@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-00f0ff?style=for-the-badge&labelColor=05010f&logo=linkedin&logoColor=white)](https://linkedin.com/in/rainiel-dejito-b60288394)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-16343a?style=for-the-badge&labelColor=05010f&logo=linkedin&logoColor=7dd8e4)](https://linkedin.com/in/rainiel-dejito-b60288394)
 [![GitHub](https://img.shields.io/badge/GITHUB-RDEJITO-eafbff?style=for-the-badge&labelColor=05010f&logo=github&logoColor=black)](https://github.com/rdejito)
 
 <br/><br/>
