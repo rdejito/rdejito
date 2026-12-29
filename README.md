@@ -40,7 +40,8 @@ const rainiel: Developer = {
   role: ["Frontend Developer", "DTS Trainee", "AI Explorer", "Product-minded Builder"],
   toolbox: ["React", "TypeScript", "Next.js", "Prisma ORM", "PostgreSQL"],
   exploring: "How to use AI efficiently in my work and personal projects",
-  building: "Photobooth — a browser group photobooth built with React, Vite, MUI & WebRTC (PeerJS)",
+  building: ["Photobooth — a browser group photobooth built with React, Vite, MUI & WebRTC (PeerJS)",
+             "Click - A native camera for Linux desktops/laptops"],
   creed: "Consistency is choosing to show up and move forward, no matter how small the step.",
   status: "No stack mastered yet — learning in public 🔥",
 };
@@ -132,6 +133,9 @@ I'm proud enough to put a link on.
 **Backend & Database**
 
 <img src="https://skillicons.dev/icons?i=prisma,postgresql,sqlite,mysql,nestjs&theme=dark" />
+
+**Programming Language**
+<img src="https://skillicons.dev/icons?i=rust" />
 
 **Tools & Environment**
 
