@@ -112,6 +112,28 @@ I'm proud enough to put a link on.
 
 </td>
 </tr>
+<tr>
+<td colspan="2" align="center">
+
+<a href="https://github.com/rdejito/click">
+  <img src="assets/click-card.png" width="50%" alt="Click — a native camera for Linux" />
+</a>
+
+<strong>Click</strong>
+
+A lightweight native camera for Linux desktops and laptops — photo and
+video capture, mic recording, gallery, and in-app playback, built with
+Slint and Rust.
+
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+<img src="https://img.shields.io/badge/Slint-0B0D14?style=flat-square&logo=slint&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+
+<a href="https://github.com/rdejito/click/releases"><img src="https://img.shields.io/badge/GET-RELEASE-ff2a6d?style=for-the-badge&labelColor=05010f&logo=github&logoColor=white" alt="Download release" /></a>
+<a href="https://github.com/rdejito/click"><img src="https://img.shields.io/badge/READ-SOURCE-16343a?style=for-the-badge&labelColor=05010f&logo=github&logoColor=7dd8e4" alt="Source" /></a>
+
+</td>
+</tr>
 </table>
 
 <div align="center">
@@ -134,8 +156,9 @@ I'm proud enough to put a link on.
 
 <img src="https://skillicons.dev/icons?i=prisma,postgresql,sqlite,mysql,nestjs&theme=dark" />
 
-**Programming Language**
-<img src="https://skillicons.dev/icons?i=rust" />
+**Learning**
+
+<img src="https://skillicons.dev/icons?i=rust,python,c" />
 
 **Tools & Environment**
 
@@ -227,16 +250,6 @@ I'm proud enough to put a link on.
 <img src="https://img.shields.io/badge/-eafbff-eafbff?style=flat-square" />
 
 <sub><code>// PALETTE_01 — CRIMSON HEART, NEON SOUL</code></sub>
-
-</div>
-
-<img src="assets/cyber-divider.gif" width="100%" alt="" />
-
-<img src="assets/headers/09-words-i-code-by.png" width="100%" alt="09 — Words I Code By" />
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random dev quote" />
 
 </div>
 
